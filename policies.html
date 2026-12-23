@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goodfigure policies</title>
+<meta name="description" content="Terms, privacy, refunds and credits.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts.css">
+<style>body{margin:0} .lab button{font:inherit;cursor:pointer} .lab button:focus-visible,.lab textarea:focus-visible{outline:3px solid #3154E8;outline-offset:2px} .lab textarea{font:inherit;color:inherit}</style>
+</head>
+<body>
+<div id="page"><p style="font: 18px/1.5 Figtree, sans-serif; padding: 24px">Loading…</p></div>
+<noscript><p style="font: 18px/1.5 sans-serif; padding: 24px">Goodfigure needs JavaScript to draw your graphics.</p></noscript>
+<template id="policies-template"><div class="lab" style="min-height: 100vh; box-sizing: border-box; padding: 40px clamp(16px, 3vw, 44px) 80px; background: #FFFFFF; color: #1A1C22; font-family: Figtree, sans-serif">
+<div style="margin: 0 0 28px"><a href="index.html" style="display: inline-flex; align-items: center; gap: 11px; font-size: 21px; font-weight: 600; letter-spacing: -0.015em; color: #1A1C22; text-decoration: none; padding: 8px 0"><svg width="33" height="22" viewBox="0 0 30 20" aria-hidden="true"><rect x="1.25" y="1.25" width="27.5" height="17.5" rx="3.5" fill="none" stroke="#1A1C22" stroke-width="2.5"></rect><path d="M8 14v-3M13 14V9M18 14v-4M23 14V6" stroke="#3154E8" stroke-width="2.8"></path></svg><span>Goodfigure</span></a></div>
+<p style="margin: 0 0 28px; padding: 14px 18px; border-radius: 12px; background: #FFF1C9; font-size: 16px; line-height: 1.45; max-width: 760px; box-sizing: border-box">This is a draft. The highlighted parts still need to be filled in, and a lawyer should read it before launch.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 40px"><sc-for list="{{tabs}}" as="s" hint-placeholder-count="5"><button type="button" onClick="{{s.go}}" aria-pressed="{{s.on}}" style="min-height: 44px; border: 0; border-radius: 11px; padding: 0 15px; font-size: 15px; font-weight: 500; background: {{s.bg}}; color: {{s.ink}}">{{s.name}}</button></sc-for></div>
+<h1 style="margin: 0 0 32px; font-size: clamp(34px, 4.4vw, 60px); line-height: 1.02; font-weight: 600; letter-spacing: -0.035em; text-wrap: balance">{{title}}</h1>
+<div style="max-width: 700px"><sc-for list="{{secs}}" as="q" hint-placeholder-count="5"><section style="margin-bottom: 32px"><h2 style="margin: 0 0 8px; font-size: 23px; line-height: 1.2; font-weight: 600; letter-spacing: -0.015em">{{q.h}}</h2>
+<sc-if value="{{q.isP}}" hint-placeholder-val="{{true}}"><p style="margin: 0; font-size: 18px; line-height: 1.55; overflow-wrap: anywhere"><sc-for list="{{q.p}}" as="w" hint-placeholder-count="1"><span style="background: {{w.bg}}">{{w.t}}</span></sc-for></p></sc-if>
+<sc-if value="{{q.isL}}" hint-placeholder-val="{{false}}"><ul style="margin: 0; padding-left: 22px; font-size: 18px; line-height: 1.5"><sc-for list="{{q.l}}" as="w" hint-placeholder-count="4"><li style="margin-bottom: 6px; overflow-wrap: anywhere">{{w.t}}</li></sc-for></ul></sc-if></section></sc-for></div>
+</div></template>
+<script src="assets/runtime.js"></script>
+<script src="assets/policies.js"></script>
+</body>
+</html>
